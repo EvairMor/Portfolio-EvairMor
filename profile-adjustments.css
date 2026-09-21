@@ -1,0 +1,14 @@
+.profile-eyebrow {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.profile-identity h1 {
+  font-size: clamp(44px, 5.4vw, 72px);
+}
+
+@media (max-width: 880px) {
+  .profile-identity h1 {
+    font-size: clamp(40px, 8.5vw, 52px);
+  }
+}
