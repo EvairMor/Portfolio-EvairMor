@@ -1267,3 +1267,173 @@ img {
     animation-iteration-count: 1 !important;
   }
 }
+
+
+/* === Portfolio expansion 2026-09-22 === */
+.page-witch {
+  --work-accent: #e47b4d;
+}
+
+.page-zhuoye {
+  --work-accent: #d0b067;
+}
+
+.quote-line,
+.page-novel .part-copy.captain-letter,
+.page-zhuoye .part-copy.captain-letter {
+  margin: 0 0 0.88em;
+  padding: 0 0 0 1.25em;
+  border-left: 2px solid rgba(90, 167, 160, 0.48);
+  color: #aeb6b5;
+  text-align: justify;
+  text-indent: 0;
+  white-space: pre-wrap;
+}
+
+.work-divider {
+  height: 1px;
+  margin: 48px 0;
+  border: 0;
+  background: var(--line-strong);
+}
+
+.page-novel .work-content,
+.page-zhuoye .work-content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.page-novel .article-title,
+.page-zhuoye .article-title {
+  text-align: center;
+}
+
+.page-novel .body-copy,
+.page-novel .part-copy,
+.page-zhuoye .body-copy,
+.page-zhuoye .part-copy {
+  font-size: clamp(17px, 1.25vw, 19px);
+  line-height: 2.05;
+  text-indent: 2em;
+}
+
+.page-novel .ornament,
+.page-zhuoye .ornament {
+  margin: 58px 0;
+}
+
+
+.page-zhuoye .heading-3.novel-number {
+  margin: 2.7em 0 0.72em;
+  color: #707978;
+  font-family: "Source Han Serif", serif;
+  font-size: 0.76em;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.disclosure-witch-scene {
+  margin-top: 100px;
+}
+
+.disclosure-witch-scene .disclosure-title {
+  margin: 0;
+}
+
+.disclosure-witch-scene .disclosure-panel {
+  margin-top: 26px;
+}
+
+.page-witch .scene-heading {
+  margin-top: 0;
+  padding: 22px 0 15px 20px;
+  border-left: 4px solid var(--work-accent);
+  color: var(--text-bright);
+}
+
+.page-witch .scene-meta {
+  margin: 0 0 0.72em;
+  color: #8d9695;
+  font-size: 0.95em;
+}
+
+.page-witch .stage-direction {
+  margin: 24px 0 24px 18px;
+  color: #858d8c;
+}
+
+.page-witch .script-dialogue {
+  margin: 18px 0 24px 22px;
+  padding-left: 20px;
+  border-left: 1px solid #4f5757;
+  color: #c9cecd;
+}
+
+.page-witch .script-dialogue .speaker {
+  margin-right: 0.62em;
+  color: var(--work-accent);
+  font-family: "Source Han Serif", serif;
+  font-weight: 700;
+}
+
+.page-witch .script-dialogue .dialogue {
+  color: #e0e3e2;
+}
+
+.page-witch .script-note {
+  color: #d5c4b9;
+}
+
+.secret-reading rt {
+  color: var(--work-accent);
+  font-family: "Source Han Serif", serif;
+  font-size: 0.55em;
+  letter-spacing: 0;
+}
+
+.page-witch .letter-heading {
+  margin: 54px 0 20px;
+  color: var(--text-bright);
+  font-family: "Source Han Serif", serif;
+  font-size: clamp(21px, 2vw, 29px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.page-witch .letter-body {
+  margin: 0 0 0.88em;
+  padding-left: 2em;
+  color: #adb4b3;
+  text-align: justify;
+}
+
+@media (min-width: 881px) and (max-width: 1280px) {
+  .site-nav {
+    gap: 18px;
+    margin: 0 16px;
+  }
+
+  .site-nav a {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 880px) {
+  .page-witch .script-dialogue {
+    margin-left: 0;
+  }
+
+  .page-witch .stage-direction {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .page-novel .body-copy,
+  .page-novel .part-copy,
+  .page-zhuoye .body-copy,
+  .page-zhuoye .part-copy {
+    font-size: 16px;
+    line-height: 2;
+  }
+}
