@@ -1270,6 +1270,77 @@ img {
 
 
 /* === Portfolio expansion 2026-09-22 === */
+.page-urban {
+  --work-accent: #5aa7a0;
+}
+
+.page-urban .work-hero .part-copy.urban-tagline {
+  max-width: 900px;
+  margin-top: 4px;
+  color: #d7dcdb;
+  font-family: "Source Han Serif", serif;
+  font-size: clamp(19px, 1.75vw, 27px);
+  font-weight: 700;
+  line-height: 1.55;
+}
+
+.page-urban .work-lead {
+  margin: 0 0 72px;
+  padding: 3px 0 3px 24px;
+  border-left: 2px solid rgba(90, 167, 160, 0.5);
+}
+
+.page-urban .work-lead .part-copy {
+  margin-bottom: 0.92em;
+  color: #a9b0af;
+  font-size: clamp(16px, 1.08vw, 18px);
+  line-height: 1.95;
+}
+
+.page-urban .work-lead .part-copy:first-child {
+  color: #c7cdcc;
+  font-size: clamp(17px, 1.2vw, 20px);
+}
+
+.page-urban .work-lead .part-copy:last-child {
+  margin-bottom: 0;
+}
+
+.page-urban .work-lead + .heading-2 {
+  margin-top: 0;
+}
+
+.page-urban .body-copy strong,
+.page-urban .urban-list-item strong {
+  color: #d6dbda;
+  font-weight: 700;
+}
+
+.page-urban .urban-list {
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+}
+
+.page-urban .urban-list-item {
+  position: relative;
+  margin: 0 0 10px;
+  padding-left: 1.45em;
+  color: #a9b0af;
+  line-height: 1.82;
+}
+
+.page-urban .urban-list-item::before {
+  position: absolute;
+  top: 0.8em;
+  left: 0.18em;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(90, 167, 160, 0.82);
+  content: "";
+}
+
 .page-witch {
   --work-accent: #e47b4d;
 }
@@ -1419,6 +1490,16 @@ img {
 }
 
 @media (max-width: 880px) {
+  .page-urban .work-hero .part-copy.urban-tagline {
+    margin-top: 24px;
+    font-size: clamp(19px, 5vw, 24px);
+  }
+
+  .page-urban .work-lead {
+    margin-bottom: 50px;
+    padding-left: 17px;
+  }
+
   .page-witch .script-dialogue {
     margin-left: 0;
   }
